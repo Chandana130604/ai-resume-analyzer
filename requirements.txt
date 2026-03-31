@@ -1,0 +1,17 @@
+streamlit
+pandas
+requests
+python-dotenv
+PyPDF2
+python-docx
+flask
+pywhatkit
+streamlit-autorefresh
+mysql-connector-python
+openai
+scikit-learn
+numpy
+nltk
+sentence-transformers
+spacy
+torch

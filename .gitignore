@@ -1,0 +1,30 @@
+﻿# Virtual environments
+.venv/
+venv/
+env/
+
+# Python cache
+__pycache__/
+*.pyc
+
+# IDE
+.idea/
+.vscode/
+
+# Environment secrets
+.env
+
+# User uploads and data
+uploads/
+resumes/
+data/
+abc_company/
+pyresparser/
+
+# Temporary files
+PyWhatKit_DB.txt
+*.log
+
+# OS junk
+.DS_Store
+Thumbs.db
